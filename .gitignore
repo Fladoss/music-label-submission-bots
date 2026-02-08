@@ -1,4 +1,3 @@
-**/*.iml
 .env
 *.env
 **/secrets/
