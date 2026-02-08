@@ -1,0 +1,8 @@
+**/*.iml
+.env
+*.env
+**/secrets/
+*.log
+target/
+.idea/
+*.iml
